@@ -12,6 +12,6 @@ Es necesario para su correcto funcionamiento tener pre-instalada la extensión D
 
 Una vez instalada, la extensión funcionará de forma automática. Al hacer una búsqueda en alguno de los 3 sitios mencionados anteriormente, se abrirán pestañas extra para incorporar búsquedas de los 2 no utilizados. Luego se actualizará la pestaña original con íconos que indicarán si el resultado estuvo en los 2 sitios y en qué posición de su ranking se encontraba. 
 
-Si se cuenta con peers conectados a través de la extensión Draftp2p, también se enviarán mensajes de solicitud de búsqueda a los peers y se actualizará la pestaña original indicando cuántos de los peers vieron los mismos resultados que nosotros. En el botón de burbuja ubicado en la barra de búsqueda se podrá ver un resumen de los resultados si lo presionamos. Mostrará además, en el caso de los resultados de peers, qué posición promedio tenía ese resultado en el ranking.
+Si se cuenta con peers conectados a través de la extensión Draftp2p, también se enviarán mensajes de solicitud de búsqueda a los peers (y se abrirán pestañas en el navegador de los peers) y se actualizará la pestaña original indicando cuántos de los peers vieron los mismos resultados que nosotros. En el botón de burbuja ubicado en la barra de búsqueda se podrá ver un resumen de los resultados si lo presionamos. Mostrará además, en el caso de los resultados de peers, qué posición promedio tenía ese resultado en el ranking.
 
 
